@@ -1,0 +1,60 @@
+reference,candidate,f1_score,above_f1
+We walked along the old stone bridge crossing the river.,We crossed the old stone bridge over the river.,0.853,True
+The old market square was quiet in the early morning.,The historic market square was silent early in the morning.,0.8496,False
+Noticed the distant hills turning purple as the light faded.,"As the light faded, the distant hills turned purple.",0.8491,False
+The scientist published her findings in a prestigious journal.,The scientist released her findings in a leading journal.,0.9006,True
+Heavy rain caused the local football match to be postponed.,The local football match was postponed because of heavy rain.,0.8693,True
+Frequent exercise is known to improve cardiovascular health.,Regular exercise helps improve cardiovascular health.,0.8098,False
+The chef prepared a three-course meal for the distinguished guests.,The chef cooked a three-course dinner for the honoured guests.,0.8823,True
+Global temperatures are rising at an alarming rate according to recent data.,Recent data shows global temperatures are rising at an alarming rate.,0.8935,True
+Software developers often collaborate on open-source projects.,Software developers often work together on open-source projects.,0.9047,True
+The library offers a wide range of digital resources for students.,The library provides students with a broad range of digital resources.,0.9064,True
+The architecture of the building reflects a modernist aesthetic.,The building's architecture reflects a modernist style.,0.877,True
+Traveling to new countries can broaden one's perspective on life.,Travelling to new countries can broaden a person's outlook on life.,0.8562,True
+The company decided to implement a new remote work policy.,The company adopted a new policy for remote work.,0.8451,False
+Wildfires have destroyed thousands of acres of forest land.,Wildfires have burned thousands of acres of forest.,0.9205,True
+Learning to play an instrument requires patience and dedication.,Learning to play a musical instrument takes patience and dedication.,0.9439,True
+The museum houses a significant collection of Impressionist paintings.,The museum contains an important collection of Impressionist paintings.,0.9446,True
+Electric vehicles are becoming more affordable for the average consumer.,Electric cars are becoming more affordable for average consumers.,0.9503,True
+The committee reached a unanimous decision regarding the proposal.,The committee unanimously agreed on the proposal.,0.8039,False
+Technological advancements have changed the way we communicate.,Technological progress has changed how we communicate.,0.9301,True
+The mountain peak was hidden by a thick layer of clouds.,A thick layer of cloud hid the mountain peak.,0.8523,True
+The sun disappeared behind the horizon.,The sun sank below the horizon.,0.8863,True
+Coffee consumption has increased globally.,Coffee consumption has risen around the world.,0.9126,True
+The lecture focused on the principles of thermodynamics.,The lecture concentrated on the principles of thermodynamics.,0.9722,True
+She decided to pursue a career in environmental law.,She chose to pursue a career in environmental law.,0.9666,True
+The garden requires regular maintenance to thrive.,The garden needs regular care in order to thrive.,0.8508,True
+Economic growth is expected to slow down next year.,Economic growth is expected to slow next year.,0.9717,True
+The novel was adapted into a successful film.,The novel was turned into a successful film.,0.9336,True
+Volunteers distributed food to those in need.,Volunteers handed out food to people in need.,0.9207,True
+The bridge was closed for repairs during the weekend.,The bridge was shut for repairs over the weekend.,0.9465,True
+Astronauts conducted experiments in zero gravity.,Astronauts carried out experiments in zero gravity.,0.951,True
+The city council voted to increase funding for public parks.,The city council approved increased funding for public parks.,0.9377,True
+A balanced diet is essential for maintaining a healthy weight.,A balanced diet is important for maintaining a healthy weight.,0.9776,True
+The storm damaged several power lines in the area.,The storm damaged several power lines nearby.,0.9257,True
+He received an award for his outstanding contribution to science.,He won an award for his outstanding contribution to science.,0.962,True
+The hotel offers spectacular views of the ocean.,The hotel provides spectacular ocean views.,0.934,True
+Cybersecurity is a top priority for modern businesses.,Cybersecurity remains a major priority for modern businesses.,0.9344,True
+The painting was sold at an auction for a record price.,The painting sold at auction for a record amount.,0.8637,True
+They explored the ruins of the ancient civilization.,They explored the ruins of an ancient civilization.,0.9342,True
+Regular dental checkups help prevent tooth decay.,Regular dental checkups can help prevent tooth decay.,0.9573,True
+The train station was crowded with commuters.,The train station was full of commuters.,0.8954,True
+The narrow lane opened onto a wide cobbled square.,The narrow lane led into a wide cobbled square.,0.9117,True
+Mist clung to the valley as we descended the hillside.,Mist hung over the valley as we walked down the hillside.,0.8411,False
+The smell of salt water grew stronger as we neared the coast.,The scent of salt water grew stronger as we approached the coast.,0.9534,True
+We rested on a wooden bench overlooking the harbour.,We sat on a wooden bench overlooking the harbour.,0.9543,True
+The path wound steeply upward through dense woodland.,The path climbed steeply through dense woodland.,0.9024,True
+Sunlight broke through the canopy and scattered across the ground.,Sunlight filtered through the canopy and fell across the ground.,0.8353,False
+The town appeared below us as we crested the ridge.,"When we reached the ridge, the town lay below us.",0.7148,False
+Wildflowers lined both sides of the track through the meadow.,Wildflowers bordered both sides of the meadow path.,0.8358,False
+The old lighthouse stood alone at the edge of the headland.,The old lighthouse stood by itself on the edge of the headland.,0.9235,True
+We followed the river downstream until it met the sea.,We followed the river downstream to where it met the sea.,0.9426,True
+Rain began to fall softly as we crossed the open moorland.,A light rain started as we crossed the open moor.,0.7803,False
+The churchyard was shaded by an enormous yew tree.,The churchyard lay in the shade of a huge yew tree.,0.8066,False
+We stopped at a stone wall to take in the view across the valley.,We paused by a stone wall to admire the view across the valley.,0.8956,True
+The harbour was busy with fishing boats returning at dusk.,"At dusk, the harbour was busy with fishing boats returning.",0.9367,True
+Mud clung to our boots as we crossed the waterlogged field.,Mud stuck to our boots as we crossed the waterlogged field.,0.9187,True
+The ruins of the old mill stood beside a fast-moving stream.,The remains of the old mill stood beside a fast-flowing stream.,0.9321,True
+We heard birdsong long before we saw the woodland edge.,We heard birds singing long before we reached the edge of the woods.,0.7443,False
+The cliff path offered vertiginous views down to the rocky shore.,The cliff path gave us dizzying views of the rocky shore below.,0.7394,False
+Frost had settled on the grass overnight leaving everything silver.,"Overnight frost had settled on the grass, leaving everything silver.",0.7789,False

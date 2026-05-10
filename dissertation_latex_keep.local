@@ -1,0 +1,64 @@
+
+% --- Please remove all the content in this section --- %
+\par \hl{This content gives some examples of latex commands that might be used. To cite an article, using the apa style, at the end of a sentence, simply reference the label from the bibliography file. Examples below:}
+\begin{itemize} 
+\item \hl{phd thesis:} \cite{Longo2014}.
+\item \hl{article in a conference proceeding:} \cite{Longo2016}
+\item \hl{journal article:} \cite{einstein}
+\item \hl{chapter book:} \cite{Longo2011c}
+\item \hl{book:} \cite{dirac}
+\item \hl{websites: references to web sites should be included as footnotes and not included in the References/Bibliography (they are not scientific contributions).}
+\end{itemize}
+
+\hl{If you wanna cite something at the beginning of the sentence see below.}
+
+\begin{itemize}
+    \item \citeA{Longo2016} \hl{proposed a framework for human mental workload representation and assessment.}
+\end{itemize}
+
+\par \hl{An example of a numbered bullet point list. To number the list, replace itemize with enumerate}
+\begin{enumerate}
+\item \hl{This is the first item.}
+\item \hl{Item number 2.}
+\item \hl{etc.}
+\end{enumerate}
+
+\par \hl{An example of a simple table. This can be referenced in the text using the label given to table} \ref{tab:sample_table}. \hl{The same can be done for sections, equations or figures.}
+\begin{table}[H]
+  \centering
+    \caption{\hl{A sample table}}
+    \begin{tabular}{| c | c | c |}
+    \hline
+     & \textbf{Column 1} & \textbf{Column 2} \\ \hline
+    \textbf{Row 1} & 0 & 1 \\ \hline
+    \textbf{Row 2} & 2 & 3 \\ \hline
+    \textbf{Row 3} & 4 & 5 \\ \hline
+    \end{tabular}
+  \label{tab:sample_table}
+\end{table}
+
+\par \hl{An example of a figure or image:}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.5]{TU_logo}
+    \caption{\hl{Sample image}}
+    \label{fig:logo}
+\end{figure}
+
+\noindent \hl{\textbf{Tables and figures guidelines:}}
+\begin{itemize}
+    \item \hl{Tables and figures cannot span 2 pages.}
+    \item \hl{Each figure and table has to have a caption.}
+    \item \hl{Pages cannot be half empty because of a large figure or table cannot be placed in it.}
+    \item \hl{Place the large figure or table in a new page and refer it with a label within the text (eg. Figure x.y in page x depicts...). }
+    \item \hl{Each figure and table must be within left and right margins and must be fully readable}
+\end{itemize}
+
+\par \hl{A sample equation}:
+
+\begin{equation}
+e^{i\pi} = -1
+\end{equation}
+
+% -----------

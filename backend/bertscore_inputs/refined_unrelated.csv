@@ -1,0 +1,84 @@
+reference,candidate,f1_score,above_f1
+Rain began to fall on the cobblestones.,Actuarial tables revised mortality assumptions.,0.019,False
+The recipe calls for three cloves of garlic.,Habeas petitions challenged retroactive sentencing.,0.044,False
+Glaciers are retreating at an unprecedented rate.,Lithography masks aligned nanometer wafers.,-0.0033,False
+The antique clock struck twelve times.,Derivatives traders hedged currency exposure.,0.0375,False
+A hummingbird hovered near the red hibiscus.,Probate filings named contingent beneficiaries.,-0.008,False
+The novel's protagonist travels to Mars.,Isotopic assays detected xenon contamination.,0.0584,False
+Jupiter is the largest planet in our solar system.,Amphora inscriptions documented grain tariffs.,0.0743,False
+The carpenter measured the wood twice.,Semaphore protocols synchronized harbor cranes.,0.1076,False
+Honey never spoils if kept in a sealed jar.,Fiduciary duties constrained trustee discretion.,0.0815,False
+Whales communicate through complex songs.,Warehouse pallets jammed beneath conveyor guards.,0.1445,False
+Leaves turn vibrant colors in the autumn.,Endowment yields funded graduate fellowships.,0.1157,False
+The museum features an exhibit on ancient Egypt.,Spectrographs isolated ionized argon lines.,0.1105,False
+A solar eclipse will occur next month.,Epidemiologists modeled vector transmission.,0.0491,False
+The bakery sells fresh croissants every morning.,Transit validators desynced after overnight patching.,0.1426,False
+The chess player considered her next move.,Paleographers dated marginal annotations.,0.1141,False
+The train arrived ten minutes ahead of schedule.,Auditors sampled receivables for impairment.,0.0548,False
+Bees are essential for pollinating crops.,Brokerage ledgers reconciled clearing positions.,0.094,False
+The waterfall created a mist in the canyon.,Sovereign bonds widened against benchmarks.,0.1197,False
+A spider spun a web across the doorway.,Jurisprudence seminars examined stare decisis.,0.0017,False
+The wind rattled the window frames.,Annealing schedules altered crystal lattices.,0.1439,False
+They decided to go camping in the woods.,Notation software rendered contrapuntal voices.,0.119,False
+Apples are high in fiber and vitamin C.,Bidirectional encoders outperform bagged ngrams.,0.0217,False
+Shadows lengthened as the sun went down.,Ceramic capacitors filter supply ripple.,0.1095,False
+Coffee beans are actually seeds.,Credit default swaps price sovereign risk.,0.0586,False
+The dog barked at the passing bicycle.,Checksum residue in escrow ledger cache.,0.0438,False
+Snow covered the rooftops overnight.,Valve shims misfiled after depot intake.,0.2012,True
+She lit a candle in the window.,Indemnity riders voided upstream coverage.,0.2082,True
+The lake was still at sunrise.,Thermal paste oxidized beneath socket pins.,0.1298,False
+Birds gathered on the telephone wires.,Arbitrage spreads narrowed across yen futures.,0.1207,False
+He dropped the keys under the sofa.,Crimp terminals loosened inside relay housing.,0.2182,True
+The soup simmered on the stove.,Backplane firmware desynced during rack failover.,0.1234,False
+A child laughed near the fountain.,Subrogation clauses superseded prior attachments.,0.2245,True
+The moon reflected on the wet road.,Anodized brackets warped beside intake vents.,0.2276,True
+We stopped to tie our boots.,Ledger snapshots diverged after shard rotation.,0.2144,True
+The blanket smelled of cedar wood.,Escutcheon plates rattled in transit crates.,0.1981,False
+Lanterns glowed along the narrow lane.,Capstan bearings scored under torsion load.,0.137,False
+She folded the letter into her coat pocket.,Syndicated notes repriced below covenant bands.,-0.0106,False
+The kettle whistled in the kitchen.,Hash indexes fragmented across replica nodes.,0.2016,True
+The children skipped stones across the pond.,Retainer seals delaminated during pressure cycling.,0.1672,False
+Fog drifted over the empty harbour.,Deferred premiums settled against reserve tranches.,0.1955,False
+He watched the clouds from the porch.,Voucher batches stalled in claims ingestion.,0.1962,False
+Fresh paint dried on the garden gate.,Counterparty notices amended margin waterfalls.,0.1465,False
+The fire crackled through the night.,Bootloader segments mismatched archive manifests.,0.1624,False
+She rinsed the teacup in cold water.,Tar ballast shifted under gantry braking.,0.1245,False
+The orchard smelled sweet after rain.,Policy riders constrained mezzanine drawdowns.,0.1644,False
+A robin hopped across the lawn.,Manifold studs sheared beside coolant channels.,0.1589,False
+The lantern swung in the wind.,Service tokens expired after queue replay.,0.2271,True
+They sat quietly beside the canal.,Pension trustees disputed callable maturities.,0.1849,False
+The baker dusted the loaf with flour.,ACL fragments persisted in orphaned buckets.,0.1716,False
+A tractor moved slowly across the field.,Indenture waivers postponed coupon sweeps.,0.1794,False
+The tide crept over the pebbles.,Bushing collars loosened around feeder shafts.,0.1456,False
+He opened the map by the campfire.,Render caches invalidated after branch rebase.,0.1957,False
+She watered the herbs on the sill.,Copper braid separated near terminal lugs.,0.1707,False
+The gate creaked as it opened.,Fallback routes oscillated under mesh convergence.,0.1315,False
+A heron stood motionless in the reeds.,Prospectus drafts omitted escrow contingencies.,0.0778,False
+The notebook lay beside the lamp.,Ceramic washers cracked in vacuum chambers.,0.1565,False
+The attic was full of old trunks.,Contribution caps altered pension accrual tables.,0.1365,False
+The chapel bell rang at noon.,Residual clauses outlived the merger filing.,0.2281,True
+Wild grass brushed against our legs.,Solder mask blistered near plated vias.,0.1503,False
+The ferry left the dock at noon.,Mortgage tranches repriced after benchmark resets.,0.1593,False
+A scarf hung from the chair.,Telemetry daemons forked during kernel rollback.,0.1514,False
+We filled the bottle from the tap.,Acquisition memos redlined indemnity carveouts.,0.2087,True
+The mailbox rattled in the wind.,Queue offsets reset after broker election.,0.2157,True
+She brushed mud from her jeans.,Swap spreads widened across sovereign tenors.,0.054,False
+The radio played softly in the garage.,Capacitor sleeves split within the power cage.,0.207,True
+A gull circled above the pier.,Tariff schedules excluded bonded transfers.,0.2104,True
+The meadow shimmered in the heat.,Claims adjusters reconciled salvage ledgers.,0.2102,True
+The apples rolled out of the basket.,Retention holdbacks survived final arbitration.,0.2109,True
+Rain tapped against the skylight.,Bearing journals pitted around seal grooves.,0.0565,False
+The cottage door was painted blue.,Auth headers failed during nonce rotation.,0.1609,False
+She paused beside the stone well.,Preference shares diluted redemption rights.,0.0503,False
+A deer vanished into the trees.,Escrow remittances bypassed dormant accounts.,0.2278,True
+The bread cooled on the rack.,Die springs fatigued beneath punch plates.,0.2198,True
+The lantern went out at midnight.,Drive belts wandered off crowned pulleys.,0.1734,False
+His gloves were soaked by the rain.,Trust indentures restricted collateral release.,0.148,False
+A bell rang somewhere in the fog.,Deferred credits distorted lease impairment.,0.1013,False
+The suitcase would not fit under the seat.,Thread lockers cured around captive screws.,0.1693,False
+The calf followed its mother through the gate.,Quota hedges rolled into inverse swaps.,0.1507,False
+Steam rose from the pavement after the shower.,Ribbon cables abraded against chassis rails.,0.1395,False
+He closed the shutters before dark.,Liquidators disputed waterfall priority.,0.2145,True
+The stream curved around the meadow.,Index shards rebuilt after checksum panic.,0.1606,False
+A sparrow pecked at the crumbs.,Ceramic spacers fractured near torque stops.,0.1076,False
+The mirror fogged after the bath.,Settlement batches failed at clearing cutover.,0.188,False
